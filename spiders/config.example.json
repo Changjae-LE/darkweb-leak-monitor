@@ -1,0 +1,9 @@
+{
+    "example_onion_site.onion": {
+        "method": "cookie",
+        "cookies": {
+            "_token": "YOUR_TOKEN",
+            "_uuid": "YOUR_UUID"
+        }
+    }
+}
